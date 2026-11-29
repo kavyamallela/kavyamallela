@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Kavya 👋
 
-<!--
-**kavyamallela/kavyamallela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Engineer | MSc Advanced Computer Science, University of Leicester
 
-Here are some ideas to get you started:
+I work in SQL and Python first, with Excel and Power BI for analysis and
+reporting. I like building things with data: collecting it, cleaning it
+and getting it into shape so it can be used.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- **UK Weather Data Pipeline** — Python, API and SQL. Pulls daily weather
+  data for UK cities from an API, checks it, and loads it into a database.
+- **Online Retail Sales Analysis** — Excel, SQL and Power BI. Cleaned a
+  retail sales dataset and built dashboards for the main sales trends.
+- **Netflix Movies & TV Shows Analysis** — Python (pandas). Cleaned and
+  explored a large catalogue dataset to find patterns by genre, year and type.
+
+## Experience
+
+- **Machine Learning Data Associate, Amazon** (Apr-Sep 2024) — labelled,
+  reviewed and verified image, video and text data used to train and
+  validate machine learning models, working to accuracy and productivity goals.
+- **Trading Assistant, Sainsbury's** (Nov 2025-Present)
+- **Full Stack Web Developer (Internship), Varcons** (Aug-Sep 2022)
+
+## Skills
+
+SQL · Python (pandas) · Excel · Power BI · APIs
+
+## Find me
+
+- LinkedIn: https://www.linkedin.com/in/m-r-kavya1
+- Email: mrkavya886@gmail.com
+
+I'm based in Leicester and open to junior data engineer roles in London
+(happy to relocate), Leicester, and remote/hybrid roles.
